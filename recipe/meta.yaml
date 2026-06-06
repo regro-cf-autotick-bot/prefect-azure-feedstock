@@ -1,5 +1,5 @@
 {% set name = "prefect-azure" %}
-{% set version = "0.4.8" %}
+{% set version = "0.4.11" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/prefect_azure-{{ version }}.tar.gz
-  sha256: 235239e3526aac1c3704e34467bb2f0c969f147c06b7297e04eb59eebbbf4952
+  sha256: f510f89978f7c78411d39c0b6a075fa470e38424d0843b6d87035ee590f6fbe7
 
 build:
   noarch: python
